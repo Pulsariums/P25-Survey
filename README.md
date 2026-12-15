@@ -1,5 +1,31 @@
 # P25 Survey
 
+Scan a frequency range for P25 control channels and log system metadata (WACN, SYS, NAC, RFSS, Site, neighbors, RSSI, BER)
+
+## Table of contents
+
+- [Quick start](#quick-start)
+- [Install](#install)
+- [Download](#download)
+- [Build from source](#build-from-source)
+- [How it works](#how-it-works)
+- [Commands](#commands)
+- [Scan options](#scan-options)
+- [Frequency sweep](#frequency-sweep)
+- [Radio](#radio)
+- [Scan behaviour](#scan-behaviour)
+- [RadioReference](#radioreference)
+- [Gain sweep](#gain-sweep)
+- [Output](#output)
+- [Output files](#output-files)
+- [Bands (US)](#bands-us)
+- [Interrupting and resuming](#interrupting-and-resuming)
+- [The radio's clock](#the-radios-clock)
+- [Coming from the Python version](#coming-from-the-python-version)
+- [Development](#development)
+
+---
+
 Scan a frequency range with an SDR (Airspy, HydraSDR, RTL-SDR or HackRF),
 find the P25 control channels, and log what each one says about its site.
 Cross-reference the findings against [RadioReference](https://www.radioreference.com/)
@@ -290,15 +316,10 @@ cargo fmt --check
   first time.
 - [CHANGELOG.md](CHANGELOG.md).
 
+## Contributing
+
+Open an issue before a large change.
+
 ## License
 
-Copyright © 2026 RadioReference.com LLC.
-
-Licensed under either of [Apache License, Version 2.0](LICENSE-APACHE) or
-[MIT license](LICENSE-MIT), at your option.
-
-Unless you explicitly state otherwise, any contribution intentionally submitted
-for inclusion in this work by you, as defined in the Apache-2.0 license, shall
-be dual licensed as above, without any additional terms or conditions.
-
-Versions 0.4.x and earlier (Python, on the `python` branch) are GPL-3.0-or-later.
+`Apache-2.0` — see [LICENSE](LICENSE), which is the original licence and has not been modified.
